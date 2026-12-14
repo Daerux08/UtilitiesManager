@@ -3,7 +3,10 @@
 ## [Unreleased]
 
 ### Added
-- **Firmware Setup (GUI)**: Added an Enter BIOS action in Settings that invokes `systemctl reboot --firmware-setup`. This requests an immediate reboot and depends on systemd and firmware support.
+- **Firmware Setup (GUI)**: Added an Enter BIOS action in Settings that invokes `systemctl reboot --firmware-setup`. It asks for confirmation, then reboots into firmware setup. Depends on systemd and firmware support.
+
+### Fixed
+- **Enter BIOS confirmation**: The Enter BIOS button no longer reboots straight away. It now asks for confirmation first, with Cancel as the default button, so a misclick or a stray Enter/Space can't trigger the reboot.
 
 ## [0.10.0-pre-alpha10] - 2026-09-07
 
