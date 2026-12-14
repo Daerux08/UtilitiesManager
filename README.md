@@ -57,7 +57,7 @@ sudo apt-get install -f
 
 **Server features:** `procps` `lm-sensors` `sysstat` `systemctl` `journalctl` `ufw` `fail2ban` `bleachbit` `ncdu`
 
-The GUI's firmware-setup action uses `systemctl reboot --firmware-setup`. It requests an immediate reboot and requires systemd plus firmware that supports this request; the app does not show a separate confirmation dialog.
+The GUI's firmware-setup action uses `systemctl reboot --firmware-setup`. It requests an immediate reboot and requires systemd plus firmware that supports this request.
 
 ---
 

@@ -80,7 +80,7 @@ The GUI interface provides an Avalonia-based desktop application with intuitive 
 
 ## Settings Window
 
-The Settings window provides an **Enter BIOS** action. Selecting it runs `systemctl reboot --firmware-setup`, which requests an immediate reboot into firmware setup. There is no additional confirmation dialog in the app. The request requires systemd and firmware support, and may be denied if the current user is not authorized to reboot.
+The Settings window provides an **Enter BIOS** action. Selecting it runs `systemctl reboot --firmware-setup`, which requests an immediate reboot into firmware setup. The request requires systemd and firmware support, and may be denied if the current user is not authorized to reboot.
 
 ## WiFi Window
 
