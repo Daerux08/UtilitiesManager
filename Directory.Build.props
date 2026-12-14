@@ -2,7 +2,7 @@
   <PropertyGroup>
     <!-- Single source of truth for the product version.
          Consumed by both projects, by build-deb.sh, and by `UtilMan version`. -->
-    <Version>0.10.0-pre-alpha10</Version>
+    <Version>0.11.0-pre-alpha11</Version>
 
     <Product>UtilitiesManager</Product>
     <Company>Alexander Kozlov</Company>

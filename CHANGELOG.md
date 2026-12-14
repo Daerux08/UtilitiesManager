@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [0.11.0-pre-alpha11] - 2026-12-15
 
 ### Added
 - **Firmware Setup (GUI)**: Added an Enter BIOS action in Settings that invokes `systemctl reboot --firmware-setup`. It asks for confirmation, then reboots into firmware setup. Depends on systemd and firmware support.

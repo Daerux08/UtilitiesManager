@@ -43,7 +43,7 @@ Tested on Linux Mint 22.2, Debian 13, Debian testing, Ubuntu 24.04, and headless
 Download the latest `.deb` from [Releases](../../releases), then:
 
 ```bash
-sudo dpkg -i utilitiesmanager_0.10.0~pre-alpha10_amd64.deb
+sudo dpkg -i utilitiesmanager_0.11.0~pre-alpha11_amd64.deb
 sudo apt-get install -f
 ```
 
@@ -128,7 +128,7 @@ projects, by `build-deb.sh`, and by `UtilMan version`.
 
 ## Recent Changes
 
-- **Unreleased**: Added a Settings action to reboot into supported firmware setup.
+- **v0.11.0-pre-alpha11**: Added a Settings action to reboot into supported firmware setup, with a confirmation dialog.
 - **v0.10.0-pre-alpha10**: Added detailed battery metadata and a power-profile selector.
 - **v0.9.0**: Ahead-Of-Time (AOT) compilation for native binary execution
   - No .NET runtime required
