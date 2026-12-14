@@ -252,7 +252,15 @@ namespace UtilitiesManager.ViewModels
                     is IClassicDesktopStyleApplicationLifetime desktop 
                     ? desktop.MainWindow : null;
                 // Show with owner so window appears on top of main window
-                settingsWindow.Show(mainWindow);
+                if (mainWindow != null)
+                {
+                    settingsWindow.Show(mainWindow);
+                }
+                else
+                {
+                    settingsWindow.WindowStartupLocation = WindowStartupLocation.CenterScreen;
+                    settingsWindow.Show();
+                }
             }
             catch (Exception ex)
             {
