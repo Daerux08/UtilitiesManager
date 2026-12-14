@@ -43,7 +43,7 @@ Tested on Linux Mint 22.2, Debian 13, Debian testing, Ubuntu 24.04, and headless
 Download the latest `.deb` from [Releases](../../releases), then:
 
 ```bash
-sudo dpkg -i utilitiesmanager_0.11.0~pre-alpha11_amd64.deb
+sudo dpkg -i utilitiesmanager_0.11.0.pre-alpha11_amd64.deb
 sudo apt-get install -f
 ```
 
